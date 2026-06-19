@@ -1,46 +1,57 @@
+/**
+ * Help Page Mock Data
+ * Provides FAQ and hero section data for the help page
+ */
+
 export const helpMockData = {
   hero: {
-    title: "Help & Support",
-    subtitle:
-      "Find quick answers, browse common issues, and contact the support team when you need a hand.",
-    note: "Quick answers for teachers and administrators using the dashboard.",
+    title: "How can we help you?",
+    subtitle: "Find answers to common questions about using the Student Behavior Dashboard",
+    note: "Can't find what you're looking for? Contact support at support@school.edu",
   },
   search: {
-    placeholder: "Search articles, FAQs, and guides",
+    placeholder: "Search FAQs...",
   },
   faqs: [
     {
-      id: "faq-add-student",
-      question: "How do I add a new student?",
-      answer:
-        'Open the Students area, choose "Add Student", complete the required fields, and save the profile.',
+      id: "1",
+      question: "What is the Student Behavior Dashboard?",
+      answer: "The Student Behavior Dashboard is a comprehensive tool designed to help educators track, analyze, and manage student behavior patterns. It provides insights into disciplinary incidents, attendance, and behavioral trends to support better student outcomes.",
     },
     {
-      id: "faq-behavior-scores",
-      question: "How are behavior scores calculated?",
-      answer:
-        "Scores combine incident severity, how often behaviors occur, and the recency of each event. District rules can adjust the weighting.",
+      id: "2",
+      question: "How do I add a new student to the system?",
+      answer: "Navigate to the Students page and click the 'Add Student' button. Fill in the required information including student ID, name, grade level, and other relevant details. Once submitted, the student will appear in your student list.",
     },
     {
-      id: "faq-edit-incidents",
-      question: "Can teachers edit incidents?",
-      answer:
-        "Yes, if their role has edit permissions. Some schools lock finalized incidents so only administrators can update them.",
+      id: "3",
+      question: "How do I record a behavior incident?",
+      answer: "Go to a student's profile and click on the 'Add Incident' button in the Behavior section. Enter the incident details, including the date, type of behavior, and any notes. You can also assign it to a specific behavior category for better tracking.",
     },
     {
-      id: "faq-backup-policy",
-      question: "What is the data backup policy?",
-      answer:
-        "Data is backed up automatically every night and retained according to district policy. Manual exports can be enabled if needed.",
+      id: "4",
+      question: "What do the different risk levels mean?",
+      answer: "Risk levels indicate the severity of behavioral concerns: Low (minimal issues), Medium (moderate concerns requiring monitoring), and High (serious concerns requiring immediate intervention).",
+    },
+    {
+      id: "5",
+      question: "How do I generate a behavior report?",
+      answer: "In the clustering or student profile view, click the 'Generate Report' button. Select the date range and specific metrics you want to include. The report will be generated as a PDF that you can download or share.",
+    },
+    {
+      id: "6",
+      question: "Can I customize behavior categories?",
+      answer: "Yes! Go to Settings > Behavior Management to create custom behavior categories and rules. You can define consequences, severity levels, and other parameters specific to your school's discipline policy.",
+    },
+    {
+      id: "7",
+      question: "How is student clustering determined?",
+      answer: "The system uses AI-powered analysis to group students into clusters based on similar behavior patterns. This helps identify trends and allows for targeted interventions for groups with similar needs.",
+    },
+    {
+      id: "8",
+      question: "How do I change my password?",
+      answer: "Go to Settings > Account and click 'Change Password'. Enter your current password, then your new password (twice for confirmation). Your password will be updated immediately.",
     },
   ],
-  footer: {
-    note: "Check the FAQs first, then contact the support desk if you need help with workflow or access.",
-    responseTime: "Typical response time: within 1 business day.",
-    supportEmail: "support@studentdashboard.edu",
-    supportPhone: "1-800-STUDENT-1",
-    supportHours: "Monday - Friday, 8:00 AM - 5:00 PM EST",
-  },
 };
-
-export const helpPageMockData = helpMockData;
